@@ -67,6 +67,7 @@ async def create_application(
         )
 
     application = Application(
+        id=__import__("uuid").uuid4().hex,
         full_name=payload.full_name,
         email=str(payload.email),
         email_lower=email_lower,
